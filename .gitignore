@@ -27,6 +27,9 @@ frontend/.vite/
 data/gtfs/*.zip
 data/gtfs/*.txt
 
+# 手動入力データ（実データのみ除外、サンプルは含める）
+data/manual/yasaka_timetable.csv
+
 # OS
 .DS_Store
 Thumbs.db

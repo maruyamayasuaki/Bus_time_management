@@ -51,6 +51,8 @@ data/gtfs/
 └── keihan_kyoto.zip
 ```
 
+**ヤサカバス対応**: GTFSデータ未公開のため、手動入力が必要です。詳細は [YASAKA_BUS_SETUP.md](YASAKA_BUS_SETUP.md) を参照してください。
+
 3. **Docker Composeで起動**
 
 ```bash
